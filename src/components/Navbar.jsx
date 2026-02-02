@@ -86,7 +86,7 @@ const Navbar = () => {
         )}
 
         {/* for large srcreen */}
-        <nav className="hidden lg:flex justify-between items-center h-20 w-[80%] mx-auto">
+        <nav className="hidden lg:flex justify-between  items-center h-20 w-[80%] mx-auto">
           <div>
             <div>
               <img
@@ -95,7 +95,7 @@ const Navbar = () => {
               />
             </div>
           </div>
-          <div className="flex align-middle gap-x-7 text-xl">
+          <div className="flex align-middle gap-x-7 text-xl items-center">
             <NavLink
               to="/"
               className={({ isActive }) =>

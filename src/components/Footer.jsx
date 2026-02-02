@@ -31,23 +31,23 @@ const year = date.getFullYear();
 const Footer = () => {
   return (
     <>
-      <div className="bg-gradient-to-b border  from-emerald-950 to-emerald-950/80 w-full h-190">
-        <div className="w-[80%] mx-auto mt-16 h-60 bg-lime-300 rounded-2xl flex items-center gap-x-10">
-          <div className="pl-[5%] w-[50%]">
+      <div className="bg-gradient-to-b border  from-emerald-950 to-emerald-950/80 w-full h-auto lg:h-190">
+        <div className="w-[90%] sm:w-[90%] lg:w-[80%] mx-auto mt-16 sm:h-auto lg:h-60  bg-lime-300 rounded-2xl flex flex-col lg:flex-row  border lg:items-center   gap-x-10">
+          <div className="mt-3 w-[90%] sm:w-[90%] mx-auto lg:w-[50%] lg:pl-[5%] lg:-mt-5 flex flex-col">
             <p className="font-semibold text-lg text-emerald-950">
               READY TO START PROJECT?
             </p>
-            <p className="font-bold text-4xl text-emerald-950">
+            <p className="font-bold sm:text-3xl text-4xl text-emerald-950">
               From Idea to Reality, Let's Begin
             </p>
           </div>
 
-          <div className="pr-[5%] w-[50%]">
+          <div className="w-[90%] mx-auto  mt-3 sm:mt-3 lg:pr-[5%] lg:w-[50%]">
             <p className="text-lg">
               Your home should be more than a place to live — it should reflect
               your lifestyle, your values, and your dreams
             </p>
-            <div className="mt-7">
+            <div className="mt-3 mb-3 lg:mt-7">
               <Button
                 content="LET'S TALK"
                 className="bg-emerald-950 text-lime-400 w-36 text-center "
@@ -58,8 +58,9 @@ const Footer = () => {
         </div>
 
         {/* ---- */}
-        <div className="mt-16 w-[80%] mx-auto grid grid-cols-4 gap-4 text-white">
-          <div className="w-full ">
+        <div className="mt-16 w-[95%] lg:w-[80%] mx-auto grid grid-cols-4 gap-4 text-white">
+          {/* brikly img and logo */}
+          <div className="col-span-4 sm:col-span-1 lg:col-span-1">
             <div className="w-30">
               <img
                 src="https://websitedemos.net/brikly-construction-company-04/wp-content/uploads/sites/1544/2025/07/Logo.svg"
@@ -77,8 +78,8 @@ const Footer = () => {
               <BsTwitterX className="w-6 h-6 hover:text-lime-400" />
             </div>
           </div>
-
-          <div className="">
+          {/* company */}
+          <div className="col-span-2 sm:col-span-1 lg:col-span-1">
             <p className="font-bold text-2xl">Company</p>
             <div className="mt-3 flex flex-col gap-3">
               <NavLink
@@ -123,7 +124,8 @@ const Footer = () => {
               </NavLink>
             </div>
           </div>
-          <div className="">
+          {/* support */}
+          <div className="col-span-2 sm:col-span-1  lg:col-span-1">
             <p className="font-bold text-2xl">Support</p>
             <div className="mt-3 flex flex-col gap-3">
               <NavLink
@@ -152,14 +154,15 @@ const Footer = () => {
               </NavLink>
             </div>
           </div>
-          <div className="">
+          {/* contact us */}
+          <div className="col-span-4 w-full sm:col-span-1 lg:col-span-1">
             <p className="font-bold text-2xl">contact us</p>
-            <div className="mt-3 flex flex-col gap-4">
+            <div className="mt-3 flex flex-col gap-4 sm:gap-2">
               {contactUs.map((item) => {
                 return (
                   <>
                     <div className="flex gap-x-4 items-center">
-                      <div className="w-10 h-10 rounded-full bg-lime-400 flex justify-center items-center">
+                      <div className="w-10 h-10 sm:w-8 sm:h-8 rounded-full bg-lime-400 flex justify-center items-center">
                         {item.icon}
                       </div>
                       <div>
@@ -174,18 +177,19 @@ const Footer = () => {
               })}
             </div>
           </div>
+
         </div>
 
         {/* -------- */}
-        <div className="mt-30 w-[80%] mx-auto border-t border-white flex justify-between">
+        <div className="mt-10 mb-5 lg:mt-30 w-[90%] mx-auto border-t border-white flex flex-col lg:flex-row sm:flex-row sm:justify-between">
           <p className="mt-2 text-gray-300 font-semibold">
-            &#169;{year} copyright by Brikly
+            &#169;{year} Copyright by Brikly
           </p>
-          <div className="mt-2 flex gap-x-4">
+          <div className="mt-2 flex gap-x-7">
             <NavLink
               to="/privacypolicy"
               className={({ isActive }) =>
-                `text-gray-300 font-semibold ${isActive ? "text-lime-400" : ""}`
+                `text-gray-300 font-semibold hover:text-lime-400 ${isActive ? "text-lime-400" : ""}`
               }
             >
               Privacy Policy
@@ -194,7 +198,7 @@ const Footer = () => {
             <NavLink
               to="/terms"
               className={({ isActive }) =>
-                `text-gray-300 font-semibold ${isActive ? "text-red-400" : ""}`
+                `text-gray-300 font-semibold hover:text-lime-400 ${isActive ? "text-red-400" : ""}`
               }
             >
               Terms & Condition

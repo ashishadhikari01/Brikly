@@ -11,19 +11,19 @@ const HomeHero = () => {
           />
         </div>
         <div className="absolute inset-0 [clip-path:ellipse(100%_95%_at_50%_0%)] lg:[clip-path:ellipse(100%_100%_at_50%_0%)] bg-gradient-to-b from-teal-900 to-teal-900/60"></div>
-        <div className="absolute top-[20%] left-[25%] sm:left-[35%] lg:left-[40%] text-white ">
+        <div className="absolute top-[25%] left-[25%] sm:left-[35%] lg:left-[43%] text-white ">
           <h1 className="font-bold px-2 py-1 bg-gray-100/30 rounded-xl shadow-xl">
             25+ YEARS OF EXCELLENCE
           </h1>
         </div>
 
-        <div className="absolute top-[28%] left-[10%] sm:left-[20%] lg:left-[25%] text-white">
+        <div className="absolute top-[33%] left-[10%] sm:left-[20%] lg:left-[32%] text-white">
           <p className="text-4xl sm:text-6xl lg:text-7xl font-bold text-center flex flex-col text-shadow-lg">
             Building Your<span>Dreams to Reality</span>
           </p>
         </div>
 
-        <div className="absolute  top-[44%] lg:top-[53%] sm:top-[47%] sm:left-[15%] lg:left-[25%] text-white">
+        <div className="absolute  top-[44%] lg:top-[55%] sm:top-[47%] sm:left-[15%] lg:left-[32%] text-white">
           <p className="w-[90%] mx-auto sm:w-full  text-lg sm:font-medium sm:text-xl lg:font-medium flex flex-col text-center text-shadow-lg">
             From custom homes to commercial spaces, Brikly delivers quality
             <span className="">
@@ -32,7 +32,7 @@ const HomeHero = () => {
           </p>
         </div>
 
-        <div className="absolute top-[64%] lg:top-[65%]  -left-[15%] sm:top-[56%] sm:left-[3%] lg:left-[20%] text-white pl-30 flex flex-col gap-4 sm:flex-row lg:flex-row gap-x-7 max-w-full">
+        <div className="absolute top-[64%] lg:top-[68%]  -left-[15%] sm:top-[56%] sm:left-[3%] lg:left-[27%] text-white pl-30 flex flex-col gap-4 sm:flex-row lg:flex-row gap-x-7 max-w-full">
           <Button
             content="ENQUIRE NOW"
             className="bg-lime-300 text-gray-700 text-xl w-60 text-center"
